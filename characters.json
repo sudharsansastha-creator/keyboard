@@ -1,0 +1,212 @@
+[
+  {
+    "id": "U001",
+    "category": "Uyir Ezhuththu",
+    "tamil": "அ",
+    "sound": "A",
+    "tamizhi": "𑀅"
+  },
+  {
+    "id": "U002",
+    "category": "Uyir Ezhuththu",
+    "tamil": "ஆ",
+    "sound": "Ā",
+    "tamizhi": "𑀆"
+  },
+  {
+    "id": "U003",
+    "category": "Uyir Ezhuththu",
+    "tamil": "இ",
+    "sound": "I",
+    "tamizhi": "𑀇"
+  },
+  {
+    "id": "U004",
+    "category": "Uyir Ezhuththu",
+    "tamil": "ஈ",
+    "sound": "Ī",
+    "tamizhi": "𑀈"
+  },
+  {
+    "id": "U005",
+    "category": "Uyir Ezhuththu",
+    "tamil": "உ",
+    "sound": "U",
+    "tamizhi": "𑀉"
+  },
+  {
+    "id": "U006",
+    "category": "Uyir Ezhuththu",
+    "tamil": "ஊ",
+    "sound": "Ū",
+    "tamizhi": "𑀊"
+  },
+  {
+    "id": "U007",
+    "category": "Uyir Ezhuththu",
+    "tamil": "எ",
+    "sound": "e",
+    "tamizhi": "𑁱"
+  },
+  {
+    "id": "U008",
+    "category": "Uyir Ezhuththu",
+    "tamil": "ஏ",
+    "sound": "ē",
+    "tamizhi": "𑀏"
+  },
+  {
+    "id": "U009",
+    "category": "Uyir Ezhuththu",
+    "tamil": "ஐ",
+    "sound": "ai",
+    "tamizhi": "𑀐"
+  },
+  {
+    "id": "U010",
+    "category": "Uyir Ezhuththu",
+    "tamil": "ஒ",
+    "sound": "o",
+    "tamizhi": "𑁲"
+  },
+  {
+    "id": "U011",
+    "category": "Uyir Ezhuththu",
+    "tamil": "ஓ",
+    "sound": "ō",
+    "tamizhi": "𑀑"
+  },
+  {
+    "id": "U012",
+    "category": "Uyir Ezhuththu",
+    "tamil": "ஔ",
+    "sound": "au",
+    "tamizhi": "𑀒"
+  },
+    {
+    "id": "M001",
+    "category": "Mei Ezhuththu",
+    "tamil": "க்",
+    "sound": "k",
+    "tamizhi": "𑀓"
+  },
+  {
+    "id": "M002",
+    "category": "Mei Ezhuththu",
+    "tamil": "ங்",
+    "sound": "ṅ",
+    "tamizhi": "𑀗"
+  },
+  {
+    "id": "M003",
+    "category": "Mei Ezhuththu",
+    "tamil": "ச்",
+    "sound": "c / s",
+    "tamizhi": "𑀘"
+  },
+  {
+    "id": "M004",
+    "category": "Mei Ezhuththu",
+    "tamil": "ஞ்",
+    "sound": "ñ",
+    "tamizhi": "𑀜"
+  },
+  {
+    "id": "M005",
+    "category": "Mei Ezhuththu",
+    "tamil": "ட்",
+    "sound": "ṭ",
+    "tamizhi": "𑀝"
+  },
+  {
+    "id": "M006",
+    "category": "Mei Ezhuththu",
+    "tamil": "ண்",
+    "sound": "ṇ",
+    "tamizhi": "𑀡"
+  },
+  {
+    "id": "M007",
+    "category": "Mei Ezhuththu",
+    "tamil": "த்",
+    "sound": "t",
+    "tamizhi": "𑀢"
+  },
+  {
+    "id": "M008",
+    "category": "Mei Ezhuththu",
+    "tamil": "ந்",
+    "sound": "n",
+    "tamizhi": "𑀦"
+  },
+  {
+    "id": "M009",
+    "category": "Mei Ezhuththu",
+    "tamil": "ப்",
+    "sound": "p",
+    "tamizhi": "𑀧"
+  },
+  {
+    "id": "M010",
+    "category": "Mei Ezhuththu",
+    "tamil": "ம்",
+    "sound": "m",
+    "tamizhi": "𑀫"
+  },
+  {
+    "id": "M011",
+    "category": "Mei Ezhuththu",
+    "tamil": "ய்",
+    "sound": "y",
+    "tamizhi": "𑀬"
+  },
+  {
+    "id": "M012",
+    "category": "Mei Ezhuththu",
+    "tamil": "ர்",
+    "sound": "r",
+    "tamizhi": "𑀭"
+  },
+  {
+    "id": "M013",
+    "category": "Mei Ezhuththu",
+    "tamil": "ல்",
+    "sound": "l",
+    "tamizhi": "𑀮"
+  },
+  {
+    "id": "M014",
+    "category": "Mei Ezhuththu",
+    "tamil": "வ்",
+    "sound": "v",
+    "tamizhi": "𑀯"
+  },
+  {
+    "id": "M015",
+    "category": "Mei Ezhuththu",
+    "tamil": "ழ்",
+    "sound": "ḻ",
+    "tamizhi": "𑀵"
+  },
+  {
+    "id": "M016",
+    "category": "Mei Ezhuththu",
+    "tamil": "ள்",
+    "sound": "ḷ",
+    "tamizhi": "𑀴"
+  },
+  {
+    "id": "M017",
+    "category": "Mei Ezhuththu",
+    "tamil": "ற்",
+    "sound": "ṟ",
+    "tamizhi": "𑀶"
+  },
+  {
+    "id": "M018",
+    "category": "Mei Ezhuththu",
+    "tamil": "ன்",
+    "sound": "ṉ",
+    "tamizhi": "𑀷"
+  }
+]
